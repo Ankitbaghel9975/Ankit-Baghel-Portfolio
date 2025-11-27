@@ -1,0 +1,1 @@
+Unzip and open index.html in a browser. Replace assets/Ankit_Resume.pdf with your resume PDF.

@@ -1,0 +1,93 @@
+
+/* Global styles - clean, modern, responsive, commented for easy customization */
+/* Fonts: Poppins is used throughout. */
+:root{
+  --bg1: #111827;
+  --accent1: #6366F1;
+  --accent2: #4B0082;
+  --glass: rgba(255,255,255,0.06);
+  --card: rgba(255,255,255,0.03);
+  --text: #E6EEF8;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(135deg,var(--accent1),var(--accent2)); color:var(--text); -webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+
+/* NAV */
+.nav{backdrop-filter: blur(6px);position:sticky;top:0;z-index:40}
+.nav-container{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 1rem}
+.logo{font-weight:700;color:white;text-decoration:none}
+.logo .accent{color:var(--accent1)}
+#nav-toggle{display:none;background:none;border:none;color:var(--text);font-size:1.4rem}
+.nav-links{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
+.nav-links a{color:var(--text);text-decoration:none;padding:0.4rem 0.6rem;border-radius:8px}
+.nav-links a:hover{background:rgba(255,255,255,0.04)}
+
+/* HERO */
+.hero{padding:4rem 0; min-height:60vh; display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center}
+.hero-left .name{font-size:2.2rem;color:var(--accent1)}
+.role{color:#cbd5e1;margin-top:6px}
+.lead{color:#cbd5e1}
+.hero-cta{margin-top:1rem;display:flex;gap:0.8rem}
+.btn{background:var(--accent1);color:white;padding:0.6rem 1rem;border-radius:10px;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08)}
+.btn.small{padding:0.4rem 0.7rem;font-size:0.9rem}
+.skill-icons{margin-top:1rem;display:flex;gap:0.6rem;flex-wrap:wrap}
+.chip{background:var(--card);padding:0.35rem 0.6rem;border-radius:999px}
+
+/* profile blob */
+.profile-blob{width:320px;height:320px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));box-shadow:0 12px 40px rgba(0,0,0,0.4)}
+.profile-img{width:80%;height:auto;border-radius:50%}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.card{background:var(--glass);padding:1rem;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.4)}
+.card h3{margin-top:0}
+
+/* Projects grid */
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.proj-card{background:linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.02));padding:1rem;border-radius:12px}
+.card-links{margin-top:0.8rem;display:flex;gap:0.5rem}
+
+/* Timeline */
+.timeline{display:flex;flex-direction:column;gap:1.2rem;margin-top:1rem}
+.timeline-item{background:var(--card);padding:1rem;border-radius:10px}
+
+/* Publications */
+.publication-card{background:rgba(255,255,255,0.03);padding:1.2rem;border-radius:12px}
+
+/* Certifications */
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.cert-card{background:var(--glass);padding:1rem;border-radius:12px}
+
+/* Skills grid */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.skill-card{background:var(--card);padding:1rem;border-radius:10px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.contact-card{background:var(--glass);padding:1rem;border-radius:10px}
+.contact-form{background:var(--card);padding:1rem;border-radius:10px;display:flex;flex-direction:column;gap:0.6rem}
+.contact-form input, .contact-form textarea{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:0.6rem;border-radius:8px;color:var(--text)}
+
+/* Footer */
+.footer{border-top:1px solid rgba(255,255,255,0.03);padding:1rem 0;margin-top:2rem}
+.footer .socials a{margin-left:0.6rem;color:#cbd5e1;text-decoration:none}
+
+/* Responsive */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .project-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .cert-grid{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr}
+  #nav-toggle{display:block}
+  .nav-links{position:fixed;right:0;top:60px;background:linear-gradient(180deg,rgba(0,0,0,0.4),rgba(0,0,0,0.6));backdrop-filter:blur(6px);width:220px;height:calc(100% - 60px);flex-direction:column;padding:1rem;transform:translateX(100%);transition:transform .25s}
+  .nav-links.open{transform:translateX(0)}
+}
+
+/* Utility */
+.accent{color:var(--accent1)}
+.dot-list{list-style:disc;margin-left:1.2rem}
